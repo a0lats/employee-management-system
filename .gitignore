@@ -1,0 +1,6 @@
+db.properties
+out/
+*.class
+lib/
+.idea/
+.vscode/
